@@ -1,0 +1,6 @@
+Component,Method
+Traffic Dataset,Madrid Traffic Dataset
+Prediction Model,LSTM
+Road Network,Graph-Based Model
+Routing Algorithms,Dijkstra / A* / ALT
+Environmental Analysis,CO₂ Estimation

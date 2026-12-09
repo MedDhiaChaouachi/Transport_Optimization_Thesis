@@ -1,0 +1,4 @@
+Algorithm,Number of Routes,Average Travel Time (s),Median Travel Time (s),Average Distance (m),Average Execution Time (ms),Average CO2 (g)
+Dijkstra,100,378.032,355.74,4866.03,28.588,877.345
+A*,100,378.032,355.74,4866.03,17.076,877.345
+ALT,100,378.032,355.74,4866.03,6.718,877.345

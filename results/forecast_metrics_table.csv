@@ -1,0 +1,5 @@
+Metric,Value,Unit,Interpretation
+MSE / test loss (RMSE^2),5842.750976562501,traffic units^2,Test-set squared error; derived from RMSE
+MAE,47.32822036743164,traffic units,Mean absolute test error
+RMSE,76.43788966580972,traffic units,Root mean squared test error
+MAPE,6.95293599285248e+16,%,Unreliable because the test data include zero traffic values

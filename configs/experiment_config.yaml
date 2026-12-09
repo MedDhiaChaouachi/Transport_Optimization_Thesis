@@ -1,0 +1,58 @@
+project:
+  name: predictive-transport-flow-optimization
+  random_seed: 42
+
+lstm:
+  sequence_length: 24
+  input_features: 14
+  feature_order:
+    - traffic_intensity
+    - hour
+    - weekday
+    - month
+    - temperature
+    - wind
+    - precipitation
+    - rush_hour
+    - travel_time_freeflow
+    - traffic_factor
+    - day_type_0
+    - day_type_1
+    - day_type_2
+    - day_type_3
+  target: traffic_intensity
+  lstm_units: [64, 32]
+  dropout: 0.20
+  dense_units: 16
+  dense_activation: relu
+  output_units: 1
+  optimizer: adam
+  loss: mse
+  initial_learning_rate: 0.001
+  reduce_lr_factor: 0.5
+  reduce_lr_patience: 3
+  reduce_lr_min_lr: 0.000001
+  batch_size: 256
+  maximum_configured_epochs: 50
+  notebook_configured_epochs: 20
+  actual_training_stopped_epoch: 7
+  best_validation_loss_epoch: 2
+  best_validation_loss: 0.0000030090805012150668
+
+routing:
+  num_experiments: 100
+  alt_landmarks: 4
+  timing_function: time.perf_counter
+  repeated_measurements: false
+  warmup: false
+  alt_preprocessing_excluded_from_query_time: true
+  baseline_emission_factor_g_co2_per_km: 180.3
+
+experimental_environment:
+  operating_system: Windows native
+  python: 3.13.6
+  routing_library: networkx
+  gpu_used_for_routing: false
+  cpu_model: undocumented
+  ram_gb: undocumented
+  dependency_versions: partial_or_undocumented

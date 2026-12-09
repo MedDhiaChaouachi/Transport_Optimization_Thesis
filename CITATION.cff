@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as described below."
+title: "Predictive Transport Flow Optimization: A Hybrid Machine Learning and Operations Research Approach for an Agile and Decarbonized Supply Chain"
+type: software
+repository-code: "https://github.com/YOUR_USERNAME/predictive-transport-flow-optimization"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - traffic forecasting
+  - LSTM
+  - shortest path
+  - Dijkstra
+  - A*
+  - ALT
+  - Madrid
+  - road network
